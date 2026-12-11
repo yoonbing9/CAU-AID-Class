@@ -64,7 +64,7 @@ Predicted Label: Setosa
 - Modify the dataset loading path in the script if necessary.
 
 ## License
-This project is licensed under the MIT License.
+This project is licensed under the [MIT License](https://opensource.org/license/mit).
 
 ## Author
 Developed by [윤병권](https://github.com/yoonbing9).
